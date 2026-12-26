@@ -1,36 +1,30 @@
-# 👋 Hi, I'm Haseeb Uddin | Freelance Data Analyst
+# 👋 Hi, I'm Haseeb Uddin | Full Stack Developer (.NET & MERN)
 
-### 📊 Turning Raw Data & Images into Actionable Insights
-I help businesses and researchers make data-driven decisions by transforming **raw, unstructured data** into **clean, validated, and insightful outputs** — from exploratory analysis to dataset creation for machine learning.
+### 💻 Building Web & Desktop Applications for Real-World Use
+I build **web and desktop applications** using **React, Node.js, TypeScript, C# and .NET**, with a focus on **REST APIs, database-driven applications and business automation**. I hold a **BS in Computer Science** from Sukkur IBA University and I'm based in Lahore, Pakistan.
 
 My work spans:
-- Business-focused data analysis
-- High-quality dataset preparation
-- Applied machine learning & computer vision
+- Full-stack web application development
+- Desktop applications for business operations
+- Business process automation and AI-powered search
 
 ---
 
-## 🛠️ My Data Stack
+## 🛠️ My Tech Stack
 
-**Languages & Libraries**
-- Python (Pandas, NumPy, Scikit-learn)
-- SQL (PostgreSQL, MySQL)
+**Languages**
+- C#, JavaScript, TypeScript, Python, SQL
+- HTML, CSS
 
-**Data Analysis & Visualization**
-- Exploratory Data Analysis (EDA)
-- Matplotlib, Seaborn
-- Excel Dashboards & Power Query
+**Frameworks**
+- ASP.NET, React, Node.js, Express.js
 
-**Machine Learning & CV**
-- YOLO (v5–v11) dataset preparation
-- Manual annotation & validation
-- Data quality checks & inspection pipelines
+**Databases**
+- Microsoft SQL Server, MySQL, MongoDB, Supabase
 
 **Tools**
-- Jupyter Notebooks
 - Git & GitHub
-- LabelImg
-- Microsoft Excel
+- Postman
 
 ---
 
@@ -38,32 +32,27 @@ My work spans:
 
 | Project | What I Did | Tech Used |
 |------|-----------|----------|
-| **🔍 YOLO Person & Vehicle Detection Dataset** | Curated & manually annotated 2,000 images with 4,000+ bounding boxes. Built a clean, YOLO-ready dataset with validation & inspection notebook. | Python, YOLO, LabelImg |
-| [GitHub Repo](https://github.com/Haseeb-U/yolo-person-vehicle-dataset) • [Kaggle Dataset](https://www.kaggle.com/datasets/haseebhsb/yolo-person-vehicle-detection-dataset-annotated) | | |
-| **📊 LA Crime Analysis** | Identified peak crime hours (12 PM) to support resource allocation decisions. | Python, Seaborn |
-| [GitHub Repo](https://github.com/Haseeb-U/analyzing-crime-in-Los-Angeles) | | |
-| **📈 Stack Overflow Trends** | Analyzed 5-year growth trends of popular programming languages. | Python, Pandas |
-| [GitHub Repo](https://github.com/Haseeb-U/analyzing-the-popularity-of-programming-languages) | | |
+| **⚖️ AI-Based Smart Lawyer**<br>Final Year Project, team of 3<br>[GitHub Repo](https://github.com/Haseeb-U/Smart-Lawyer) | Built web scrapers and a pipeline that prepared 3,300+ Pakistani legal documents for semantic search. Developed a RAG backend giving cited answers in English, Urdu and Roman Urdu, with 86.96% Recall@5 on 115 test queries. | RAG, Semantic Search, Web Scraping |
+| **📝 FormIt (Online Form Builder)**<br>[GitHub Repo](https://github.com/Haseeb-U/FormIt) | A tool for building, editing, sharing and submitting forms, and viewing the collected responses. | React.js, Node.js, Express.js, MongoDB |
 
 ---
 
 ## 💼 How I Can Help
-- Clean, analyze, and visualize messy datasets
-- Build reproducible EDA notebooks
-- Prepare high-quality datasets for ML & CV projects
-- Validate annotations and data integrity
-- Create portfolio-ready analytical reports
+- Build full-stack web applications with React, Node.js and .NET
+- Develop desktop applications for business operations
+- Design REST APIs and database-driven systems
+- Automate approvals, reminders and reports
+- Create dashboards to support business decisions
 
 ---
 
 ## 📫 Let's Work Together
 
-I’m currently available for **freelance data analysis & dataset preparation projects**.
+I'm open to **full stack developer roles and freelance projects**.
 
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/haseeb-uddin-q/](https://www.linkedin.com/in/haseeb-uddin-q/)
+- 💼 **LinkedIn:** [linkedin.com/in/haseeb-uddin-q](https://www.linkedin.com/in/haseeb-uddin-q/)
 - 📧 **Email:** haseebuddinq@gmail.com
-- 🐙 **GitHub:** [https://github.com/Haseeb-U](https://github.com/Haseeb-U)
-- 📑 **Kaggle:** [https://www.kaggle.com/haseebhsb](https://www.kaggle.com/haseebhsb)
-- 📟 **Portfolio:** [https://haseeb-u.github.io/](https://haseeb-u.github.io/)
+- 🐙 **GitHub:** [github.com/Haseeb-U](https://github.com/Haseeb-U)
+- 📟 **Portfolio:** [haseeb-u.github.io](https://haseeb-u.github.io/)
 
-*"Data is just numbers until you tell its story."*
+*"Turning real-world problems into working software."*
