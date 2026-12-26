@@ -32,7 +32,7 @@ My work spans:
 
 | Project | What I Did | Tech Used |
 |------|-----------|----------|
-| **⚖️ AI-Based Smart Lawyer**<br>Final Year Project, team of 3<br>[GitHub Repo](https://github.com/Haseeb-U/Smart-Lawyer) | Built web scrapers and a pipeline that prepared 3,300+ Pakistani legal documents for semantic search. Developed a RAG backend giving cited answers in English, Urdu and Roman Urdu, with 86.96% Recall@5 on 115 test queries. | RAG, Semantic Search, Web Scraping |
+| **⚖️ AI-Based Smart Lawyer**<br>Final Year Project, team of 3<br>[GitHub Repo](https://github.com/Haseeb-U/AI-Lawyer) | Built web scrapers and a pipeline that prepared 3,300+ Pakistani legal documents for semantic search. Developed a RAG backend giving cited answers in English, Urdu and Roman Urdu, with 86.96% Recall@5 on 115 test queries. | RAG, Semantic Search, Web Scraping |
 | **📝 FormIt (Online Form Builder)**<br>[GitHub Repo](https://github.com/Haseeb-U/FormIt) | A tool for building, editing, sharing and submitting forms, and viewing the collected responses. | React.js, Node.js, Express.js, MongoDB |
 
 ---
